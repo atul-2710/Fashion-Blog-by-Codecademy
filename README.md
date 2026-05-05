@@ -10,4 +10,4 @@ Use your new HTML knowledge to create the underlying structure of the blog. Make
 
 # Reference Website
 
-CodeAcademy provided following <a href="https://content.codecademy.com/courses/learn-html/elements-and-structure/fashion.html" target="_blank">Reference website</a>
+CodeAcademy provided following [Reference Website](https://content.codecademy.com/courses/learn-html/elements-and-structure/fashion.html#contact)
